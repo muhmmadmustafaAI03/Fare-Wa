@@ -1,11 +1,9 @@
-/* ===== COLOURS: cream 50%, navy 35%, orange 15% ===== */
 :root {
   --cream: #FBF4E9;
   --navy: #232E64;
   --orange: #F7791E;
 }
 
-/* ===== BASIC SETTINGS ===== */
 * {
   margin: 0;
   padding: 0;
@@ -33,7 +31,6 @@ img {
   display: block;
 }
 
-/* ===== MENU BAR ===== */
 .navbar {
   background-color: var(--navy);
   color: var(--cream);
@@ -58,7 +55,6 @@ img {
   color: var(--orange);
 }
 
-/* ===== ORANGE BUTTON ===== */
 .btn {
   display: inline-block;
   background-color: var(--orange);
@@ -76,7 +72,6 @@ img {
   color: var(--cream);
 }
 
-/* ===== HOME PAGE HERO ===== */
 .hero {
   display: flex;
   align-items: center;
@@ -105,7 +100,6 @@ img {
   border-radius: 20px;
 }
 
-/* ===== TITLE BAR ON INNER PAGES ===== */
 .page-title {
   background-color: var(--navy);
   color: var(--cream);
@@ -117,7 +111,6 @@ img {
   font-size: 36px;
 }
 
-/* ===== SECTIONS ===== */
 .section {
   padding: 45px 6%;
 }
@@ -126,7 +119,6 @@ img {
   margin-bottom: 20px;
 }
 
-/* ===== CARDS ===== */
 .cards {
   display: grid;
   grid-template-columns: repeat(4, 1fr);   /* 4 cards in a row */
@@ -156,7 +148,6 @@ img {
   border-color: var(--orange);
 }
 
-/* ===== FORMS ===== */
 .box {
   background-color: white;
   border: 2px solid var(--navy);
@@ -193,7 +184,6 @@ img {
   font-weight: bold;
 }
 
-/* ===== FOOTER ===== */
 .footer {
   background-color: var(--navy);
   color: var(--cream);
@@ -201,7 +191,6 @@ img {
   padding: 20px;
 }
 
-/* ===== SMALL SCREENS ===== */
 @media (max-width: 800px) {
   .navbar { flex-wrap: wrap; gap: 10px; }
   .menu { flex-wrap: wrap; gap: 12px; }
@@ -209,11 +198,9 @@ img {
   .cards, .two { grid-template-columns: 1fr; }
 }
 
-/* ===== HOME: remove gap above Quick Access ===== */
 .hero { padding-bottom: 10px; }
 .hero + .section { padding-top: 10px; }
 
-/* ===== YELLOW BACKGROUND BEHIND "Fare Way" ===== */
 .logo {
   background-color: #F7791E;
   color: var(--navy);
@@ -221,7 +208,6 @@ img {
   border-radius: 8px;
 }
 
-/* ===== BORDER AROUND PAGE HEADINGS ===== */
 .page-title h1.framed {
   display: inline-block;
   border: 3px solid var(--orange);
@@ -230,7 +216,6 @@ img {
   margin-bottom: 10px;
 }
 
-/* ===== TWO COLUMNS SIDE BY SIDE ===== */
 .split {
   display: grid;
   grid-template-columns: 1fr 1fr;

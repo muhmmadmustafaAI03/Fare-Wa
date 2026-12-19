@@ -70,7 +70,6 @@
       </div>
 
       <div class="split-img">
-        <!-- ADD IMAGE HERE: images/calculator.jpg -->
         <img src="images/fare-calculator.jpg" alt="Calculator and travel budget">
       </div>
     </div>
@@ -82,17 +81,13 @@
 
   <script>
     function calculate() {
-      // The numbers in the dropdowns are the km distance from Blue Area
       var from = Number(document.getElementById("from").value);
       var to = Number(document.getElementById("to").value);
       var transport = document.getElementById("transport").value;
       var budget = Number(document.getElementById("budget").value);
 
-      // Distance between the two places (never less than 2 km)
       var km = Math.abs(from - to);
       if (km < 2) { km = 2; }
-
-      // Sample fares (change these to your own researched fares)
       var fare = 0;
       if (transport == "metro")    { fare = 30; }
       if (transport == "bus")      { fare = 20 + km * 3; }
